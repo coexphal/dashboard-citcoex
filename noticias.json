@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "https://www.aenverde.es/?p=118787",
+   "titulo": "HORTYFRUTA desactiva la Extensión de Norma para berenjena",
+   "fecha": "2026-11-30T17:46:41+00:00",
+   "enlace": "https://www.aenverde.es/hortyfruta-desactiva-la-extension-de-norma-para-berenjena-3/?utm_source=rss&utm_medium=rss&utm_campaign=hortyfruta-desactiva-la-extension-de-norma-para-berenjena-3",
+   "imagen": "imagenes/118787.jpg",
+   "descripcion": "El pasado 19 de noviembre, la Organización Interprofesional de Frutas y Hortalizas de Andalucía, HORTYFRUTA, activó la Extensión de Norma en materia de calidad para la berenjena negra. Esta medida implicaba la suspensión de la comercialización de las segundas categorías de esta hortaliza para consumo en fresco, y afectaba a todos los operadores del sector,…"
+  },
+  {
+   "id": "https://www.aenverde.es/?p=118783",
+   "titulo": "IFOAM Organics Europe propone a Bruselas desarrollar un asistente de IA",
+   "fecha": "2026-11-30T17:00:38+00:00",
+   "enlace": "https://www.aenverde.es/ifoam-organics-europe-propone-a-bruselas-desarrollar-un-asistente-de-ia/?utm_source=rss&utm_medium=rss&utm_campaign=ifoam-organics-europe-propone-a-bruselas-desarrollar-un-asistente-de-ia",
+   "imagen": "imagenes/118783.jpg",
+   "descripcion": "IFOAM Organics Europe propone a la Comisión Europea poner en marcha un proyecto piloto en el que agricultores y asesores diseñen conjuntamente un asistente de IA para mejorar la toma de decisiones, reducir la carga administrativa y avanzar en una agricultura más sostenible. IFOAM Organics Europe apuesta por la agricultura ecológica como punto de partida…"
+  },
+  {
+   "id": "https://www.aenverde.es/?p=118777",
+   "titulo": "AVA-ASAJA: “El resultado electoral impone un Gobierno que cambie las políticas agrarias”",
+   "fecha": "2026-11-30T13:20:16+00:00",
+   "enlace": "https://www.aenverde.es/ava-asaja-el-resultado-electoral-impone-un-gobierno-que-cambie-las-politicas-agrarias/?utm_source=rss&utm_medium=rss&utm_campaign=ava-asaja-el-resultado-electoral-impone-un-gobierno-que-cambie-las-politicas-agrarias",
+   "imagen": "imagenes/118777.jpg",
+   "descripcion": "La Asociación Valenciana de Agricultores (AVA-ASAJA) afirma que “el resultado electoral deja un mensaje muy claro de que los valencianos y los españoles quieren un nuevo Gobierno que cambie muchas de las políticas que venían realizándose en las últimas legislaturas, entre ellas la política agraria para garantizar precios justos y una rentabilidad digna a los…"
+  },
+  {
+   "id": "https://www.aenverde.es/?p=118769",
+   "titulo": "Las Palmerillas acoge una jornada sobre los efectos de la agricultura regenerativa en la calidad de frutas y hortalizas",
+   "fecha": "2026-11-30T12:28:16+00:00",
+   "enlace": "https://www.aenverde.es/las-palmerillas-jornada-agricultura-regenerativa-epigen-healthy-bite/?utm_source=rss&utm_medium=rss&utm_campaign=las-palmerillas-jornada-agricultura-regenerativa-epigen-healthy-bite",
+   "imagen": "imagenes/118769.jpg",
+   "descripcion": "La agricultura regenerativa está despertando un interés cada vez mayor en el sector agroalimentario por su potencial para mejorar la salud del suelo, favorecer la biodiversidad y contribuir a la calidad de los alimentos. Sin embargo, muchas de estas ventajas todavía necesitan un mayor respaldo científico. En este contexto, la jornada presencial del próximo 2…"
+  },
+  {
+   "id": "https://www.aenverde.es/?p=118755",
+   "titulo": "La campaña de flores y plantas mantiene la estabilidad y aumenta la Flor de Pascua en Almería",
+   "fecha": "2026-11-30T11:25:53+00:00",
+   "enlace": "https://www.aenverde.es/la-campana-de-flores-y-plantas-mantiene-la-estabilidad-y-aumenta-la-flor-de-pascua-en-almeria/?utm_source=rss&utm_medium=rss&utm_campaign=la-campana-de-flores-y-plantas-mantiene-la-estabilidad-y-aumenta-la-flor-de-pascua-en-almeria",
+   "imagen": "imagenes/118755.jpg",
+   "descripcion": "El Comité de flores y plantas de FEPEX, constituido por responsables de las asociaciones integradas ubicadas en las principales zonas productoras de planta y flor, se reunieron el jueves pasado en Tenerife para analizar la evolución de la campaña y el Reglamento Ómnibus en materia de fitosanitarios, entre los principales temas. Respecto a la evolución…"
+  },
+  {
+   "id": "https://www.aenverde.es/?p=118750",
+   "titulo": "Los bajos precios dejan sin recolectar hasta un 30% de lechuga en Murcia",
+   "fecha": "2026-11-30T10:41:12+00:00",
+   "enlace": "https://www.aenverde.es/los-bajos-precios-obligan-a-dejar-sin-recolectar-hasta-un-30-de-la-produccion-de-lechuga-en-murcia/?utm_source=rss&utm_medium=rss&utm_campaign=los-bajos-precios-obligan-a-dejar-sin-recolectar-hasta-un-30-de-la-produccion-de-lechuga-en-murcia",
+   "imagen": "imagenes/118750.png",
+   "descripcion": "La Asociación de Organizaciones de Productores de Frutas y Hortalizas de la Región de Murcia (Proexport-AOPFH) y la Federación de Cooperativas Agrarias de Murcia (Fecoam) afirman que productores y explotaciones agrarias han tenido que recurrir a la destrucción de producciones en campo, ante el desequilibrio que existía entre la oferta y la demanda en el…"
+  },
+  {
    "id": "https://www.aenverde.es/?p=118734",
    "titulo": "Curso online de cultura de seguridad alimentaria",
    "fecha": "2026-11-30T08:02:07+00:00",
@@ -31,54 +79,6 @@
    "enlace": "https://www.aenverde.es/acuerdo-de-convenio-colectivo-en-el-manipulado-de-frutas-y-hortalizas-de-almeria/?utm_source=rss&utm_medium=rss&utm_campaign=acuerdo-de-convenio-colectivo-en-el-manipulado-de-frutas-y-hortalizas-de-almeria",
    "imagen": "imagenes/118719.jpg",
    "descripcion": "La firma del nuevo convenio colectivo del sector del manipulado y envasado de frutas, hortalizas y flores de Almería ha sido recibida con satisfacción tanto por la administración autonómica como por las organizaciones empresariales y sindicales, al suponer un marco de estabilidad laboral para una de las actividades económicas más importantes de la provincia durante…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=118716",
-   "titulo": "Almería roza el 30 % del valor de la exportación agroalimentaria de Andalucía",
-   "fecha": "2026-11-27T11:15:08+00:00",
-   "enlace": "https://www.aenverde.es/almeria-roza-el-30-del-valor-de-la-exportacion-agroalimentaria-de-andalucia/?utm_source=rss&utm_medium=rss&utm_campaign=almeria-roza-el-30-del-valor-de-la-exportacion-agroalimentaria-de-andalucia",
-   "imagen": "imagenes/118716.jpg",
-   "descripcion": "El valor de las exportaciones agroalimentarias de Andalucía durante los primeros nueve meses de 2026 están muy cercanas a los 12.000 millones de euros. Los datos publicados por la Consejería de Agricultura, Pesca, Agua y Desarrollo Rural apuntan concretamente a que la región ha comercializado en el extranjero más de 5,1 millones de toneladas de…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=118712",
-   "titulo": "De la Plaza de Luxemburgo al súper de Alcorcón",
-   "fecha": "2026-11-27T10:39:23+00:00",
-   "enlace": "https://www.aenverde.es/los-cambios-en-la-politica-agraria-comun-afectan-a-la-economia-de-las-familias-en-la-cesta-de-la-compra/?utm_source=rss&utm_medium=rss&utm_campaign=los-cambios-en-la-politica-agraria-comun-afectan-a-la-economia-de-las-familias-en-la-cesta-de-la-compra",
-   "imagen": "imagenes/118712.jpg",
-   "descripcion": "A las dos de la tarde de este 26 de noviembre, cientos de agricultores y ganaderos europeos nos concentramos en la Plaza de Luxemburgo de Bruselas, a las puertas del Parlamento Europeo. A simple vista, parece una escena lejana para quien a esa misma hora está empujando un carro en un supermercado de Alcorcón, haciendo…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=118704",
-   "titulo": "Los agricultores europeos dan la voz de alarma en Bruselas sobre la PAC con una marcha simbólica",
-   "fecha": "2026-11-27T10:21:30+00:00",
-   "enlace": "https://www.aenverde.es/los-agricultores-europeos-protestas-bruselas-pac-politica-agraria-comun/?utm_source=rss&utm_medium=rss&utm_campaign=los-agricultores-europeos-protestas-bruselas-pac-politica-agraria-comun",
-   "imagen": "imagenes/118704.jpg",
-   "descripcion": "Mientras los líderes de la UE se reunían hoy en el Consejo Europeo para abordar de forma decisiva el presupuesto comunitario 2028-2034, 700 agricultores procedentes de casi todos los Estados miembros marcharon por el barrio europeo de Bruselas. La marcha simbólica, organizada conjuntamente por la FWA, Copa Cogeca, comenzó en la Plaza de Luxemburgo y…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=118697",
-   "titulo": "Un informe científico desmonta mitos sobre la alimentación plant-based",
-   "fecha": "2026-11-27T09:06:01+00:00",
-   "enlace": "https://www.aenverde.es/un-informe-cientifico-desmonta-mitos-sobre-la-alimentacion-plant-based/?utm_source=rss&utm_medium=rss&utm_campaign=un-informe-cientifico-desmonta-mitos-sobre-la-alimentacion-plant-based",
-   "imagen": "imagenes/118697.jpg",
-   "descripcion": "La Asociación Española de Productores de Alimentos y Bebidas Vegetales (Vegeta/es) ha presentado el Informe sobre Nutrición y Alimentación Plant-Based, un documento técnico elaborado por un equipo de la Universidad Francisco de Vitoria (UFV) coordinado por el doctor Miguel López Moreno. El informe reúne la evidencia disponible sobre nutrición, salud y sostenibilidad con el objetivo…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=118668",
-   "titulo": "Competitividad, inversión y menos burocracia: las peticiones del Instituto Agroalimentario de Empresa al nuevo Gobierno",
-   "fecha": "2026-11-26T18:14:35+00:00",
-   "enlace": "https://www.aenverde.es/peticiones-del-instituto-agroalimentario-de-empresa-al-nuevo-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=peticiones-del-instituto-agroalimentario-de-empresa-al-nuevo-gobierno",
-   "imagen": "imagenes/118668.png",
-   "descripcion": "Cuatro miembros del Consejo Asesor del Instituto Agroalimentario de Empresa coinciden en la necesidad de facilitar la modernización del sector agroalimentario y destacan el impulso a la digitalización, la estabilidad normativa, el acceso a la financiación y el apoyo al campo. En semana se elecciones, han preguntado a alguno de los referentes del sector agroalimentario…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=118687",
-   "titulo": "Geolocalización agrícola de alta precisión para zonas rurales sin cobertura",
-   "fecha": "2026-11-26T13:07:17+00:00",
-   "enlace": "https://www.aenverde.es/geolocalizacion-agricola-de-alta-precision-para-zonas-rurales-sin-cobertura/?utm_source=rss&utm_medium=rss&utm_campaign=geolocalizacion-agricola-de-alta-precision-para-zonas-rurales-sin-cobertura",
-   "imagen": "imagenes/118687.jpg",
-   "descripcion": "En un contexto en el que garantizar la producción agraria y reducir los costes resulta fundamental para la viabilidad de las explotaciones agrícolas, el control eficiente de los cultivos se ha convertido en una prioridad para miles de profesionales del campo. Sin embargo, el acceso a herramientas avanzadas de monitorización y gestión sigue siendo un…"
   }
  ]
 }
