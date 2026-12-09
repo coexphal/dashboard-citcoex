@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "https://www.aenverde.es/?p=119059",
+   "titulo": "La Comisión Europea destinará 167 millones de euros en 2027 para promoción de productos agroalimentarios",
+   "fecha": "2026-12-09T07:11:11+00:00",
+   "enlace": "https://www.aenverde.es/la-comision-europea-destinara-167-millones-de-euros-en-2027-para-promocion-de-productos-agroalimentarios/?utm_source=rss&utm_medium=rss&utm_campaign=la-comision-europea-destinara-167-millones-de-euros-en-2027-para-promocion-de-productos-agroalimentarios",
+   "imagen": "imagenes/119059.jpg",
+   "descripcion": "La Comisión Europea destinará 167 millones de euros en 2027 para cofinanciar medidas de promoción de productos agroalimentarios de la UE sostenibles y de alta calidad en la Unión Europea y en todo el mundo. El programa de trabajo de la política de promoción para 2027, adoptado hoy por la Comisión, introduce tres novedades clave:…"
+  },
+  {
    "id": "https://www.aenverde.es/?p=119049",
    "titulo": "La Feria ‘Sabores Almería’ abre las puertas a la Navidad hasta el 8 de diciembre",
    "fecha": "2026-12-04T14:13:36+00:00",
@@ -71,14 +79,6 @@
    "enlace": "https://www.aenverde.es/odell-un-bioestimulante-microbiano-para-reforzar-los-cultivos/?utm_source=rss&utm_medium=rss&utm_campaign=odell-un-bioestimulante-microbiano-para-reforzar-los-cultivos",
    "imagen": "imagenes/119017.jpg",
    "descripcion": "La agricultura intensiva lleva un tiempo mirando al suelo, a la rizosfera y a la microbiología como una de las grandes fronteras para mejorar la productividad de los cultivos. La necesidad de obtener plantas más eficientes en el aprovechamiento del agua y los nutrientes, capaces de soportar mejor las condiciones de estrés y menos dependientes de determinadas…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=119018",
-   "titulo": "Investigadores del IAS-CSIC advierten de los riesgos de no cuidar los suelos",
-   "fecha": "2026-12-04T09:54:53+00:00",
-   "enlace": "https://www.aenverde.es/dia-mundial-del-suelo-ias-csic/?utm_source=rss&utm_medium=rss&utm_campaign=dia-mundial-del-suelo-ias-csic",
-   "imagen": "imagenes/119018.jpg",
-   "descripcion": "Mañana, 5 de diciembre, se conmemora el Día Mundial del Suelo, una fecha proclamada por la Asamblea General de la ONU para recordar la importancia del suelo para poder atender tres necesidades universales: Seguridad alimentaria -ya que sin suelos sanos no podemos garantizar la alimentación-, ecosistemas saludables -ya que muchos procesos naturales como la regulación…"
   }
  ]
 }
