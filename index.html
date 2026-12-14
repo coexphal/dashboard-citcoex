@@ -61,35 +61,22 @@
   .rango .mn{color:var(--turquesa);font-weight:600}
   .rango .mx{color:var(--carmesi);font-weight:600}
 
-  /* Noticias */
-  .noticias{flex:1;min-height:0;position:relative;padding:14px 24px 24px;display:flex;flex-direction:column;overflow:hidden}
-  .nt-cab{display:flex;justify-content:space-between;align-items:center}
-  .noticias::before{content:"";position:absolute;left:24px;right:24px;top:0;height:0;border-top:1px solid var(--linea)}
-  .nt-cab b{color:var(--tinta);font-size:22px;font-weight:700}
-  .nt-cab svg{height:58px;width:auto;flex:none}
-  .carrusel{flex:1;min-height:0;display:flex;overflow:hidden;margin-top:8px;touch-action:pan-y;user-select:none}
-  .pista{display:flex;flex:none;width:100%;transition:transform .7s cubic-bezier(.65,0,.35,1)}
-  .nt{flex:none;width:100%;display:flex;flex-direction:column;justify-content:center;gap:8px}
-  .nt > *{flex:none}
-  .nt.c1 p{-webkit-line-clamp:2}
-  .nt.c2 p{display:none}
-  .nt time{font-size:17px;color:var(--turquesa);font-weight:600;line-height:1.2}
-  .nt span{font-size:25px;line-height:1.25;font-weight:600;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
-  .nt.solo span{font-size:30px;-webkit-line-clamp:8}
-  .nt img{flex:none;height:170px;width:100%;object-fit:cover;border-radius:16px;corner-shape:squircle;border:1px solid var(--linea);background:var(--linea);display:block}
-  .nt-pie{display:flex;align-items:flex-end;gap:12px}
-  .nt-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
-  .nt-leer{font-size:13px;font-weight:600;color:var(--turquesa);line-height:1.3}
-  .nt-qr{flex:none;width:112px;height:112px;padding:6px;background:#fff;border:1px solid var(--linea);border-radius:14px;corner-shape:squircle}
-  .nt-qr svg{display:block;width:100%;height:100%}
-  .nt p{font-size:16px;line-height:1.35;color:var(--apple-etiqueta-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-  .puntos{display:flex;justify-content:center;align-items:center;gap:8px;height:14px;margin-top:6px}
+  /* Secciones rotativas (logos): misma pista deslizante que tenían las noticias */
+  .empresas{flex:1;min-height:0;position:relative;padding:14px 24px 24px;display:flex;flex-direction:column;overflow:hidden}
+  .empresas::before{content:"";position:absolute;left:24px;right:24px;top:0;height:0;border-top:1px solid var(--linea)}
+  .carrusel{flex:1;min-height:0;display:flex;overflow:hidden;touch-action:pan-y;user-select:none}
+  .pista{display:flex;flex:none;width:100%;height:100%;transition:transform .7s cubic-bezier(.65,0,.35,1)}
+  .em-slide{flex:none;width:100%;height:100%;display:flex;flex-direction:column;gap:12px}
+  .em-tit{flex:none;text-align:center;color:var(--tinta);font-size:22px;font-weight:700;line-height:30px;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .em-rej{flex:1;min-height:0;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:repeat(var(--filas),minmax(0,1fr));gap:12px}
+  .em-cel{min-width:0;min-height:0;display:flex;align-items:center;justify-content:center;padding:14px;background:#fff;border:1px solid var(--linea);border-radius:20px;corner-shape:squircle;box-shadow:0 1px 2px rgba(34,30,32,.04),0 6px 16px -8px rgba(0,159,174,.18)}
+  .em-cel.vacia{visibility:hidden}
+  .em-cel img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+  .em-vacio{flex:none;width:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 16px;font-size:15px;line-height:1.4;color:var(--apagado)}
+  .puntos{display:flex;justify-content:center;align-items:center;gap:8px;height:14px;margin-top:12px}
   .puntos i{width:8px;height:8px;border-radius:4px;background:var(--linea);transition:width .3s,background .3s}
   .puntos i.act{width:22px;background:var(--turquesa)}
   @media (prefers-reduced-motion:reduce){.pista,.puntos i{transition:none}}
-  .nt.nueva time{color:var(--carmesi)}
-  .nt.nueva span::before{content:"Nueva";display:inline-block;margin-right:8px;padding:0 8px;border-radius:10px;background:var(--carmesi);color:#fff;font-size:13px;font-weight:600;vertical-align:3px}
-  .nt-vacio{flex:none;width:100%;font-size:18px;color:var(--apagado);align-self:center}
 
   .estado{position:absolute;right:24px;bottom:6px;font-size:11px;color:var(--apagado)}
 </style>
@@ -174,149 +161,14 @@
     </div>
   </section>
 
-  <section class="noticias">
-    <div class="nt-cab"><b>Últimas noticias</b><svg role="img" aria-label="AenVerde" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225.32 206.57">
-  <defs>
-    <style>
-      .av-1 {
-        fill: #2bb559;
-      }
-
-      .av-2 {
-        fill: #1f3684;
-      }
-    </style>
-  </defs>
-  <g>
-    <g>
-      <g>
-        <path class="av-1" d="M130.95,85.75c-9.58-2.85-19.55-4.27-40.31-4.27C42.88,81.48,3.3,98.72.6,141.18h82.82c-.24-1.07-.36-2.23-.36-3.48,0-12.45,8.78-23.13,24.74-23.13,5.19,0,10.78.71,15.17,2.14l-6.25,24.47h88.11c-.18-.84-.21-1.67-.04-2.41l17.96-69.03C234.71,22.41,203.19,0,133.74,0c-41.91,0-66.65,5.33-89,11.74l-13.97,54.44h38.71c9.58-7.47,20.35-13.88,40.71-13.88s27.54,7.83,24.35,20.28l-3.59,13.17Z"/>
-        <path class="av-1" d="M15.1,179.88c4.61,0,8.7-1.09,11.12-2.3l1.85-7.84h-6.4c-1.15,1.32-3.05,2.65-5.88,2.65-2.42,0-3.63-1.32-3.74-4.26,11.47-.17,19.25-2.31,19.25-10.72,0-5.19-4.09-9.11-12.1-9.11-11.07,0-19.19,7.72-19.19,19.48,0,6.74,3.81,12.1,15.1,12.1M17.75,155.62c1.61,0,2.24,1.04,2.24,2.42,0,2.6-2.53,3.75-7.43,4.21.81-3.75,2.54-6.63,5.19-6.63M56.42,179.82c3.17,0,5.82-.57,7.61-1.56l1.38-6.05h-1.49c-.58,0-1.04-.86-.92-1.44l3.29-14.24c1.21-5.24-1.32-8.24-6.11-8.24-4.44,0-8.47,2.65-11.58,5.65.06-3.46-2.13-5.41-5.82-5.41-4.09,0-6.34.69-8.71,1.5l-1.44,6.39h1.79c.58,0,.98.92.86,1.44l-4.55,19.83c-.17.75.29,1.61,1.04,1.61h11.18l4.78-20.69c.92-.29,1.9-.46,2.54-.46,2.36,0,2.88.98,2.48,2.77l-2.59,11.07c-1.27,5.36.92,7.84,6.28,7.84M77.68,179.3h10.95c8.24-8.24,11.75-15.56,15.21-23.63l1.61-6.8h-10.72c-1.04,6.8-3.23,13.26-6.51,18.67h-.17l-.98-13.37c-.29-4.15-2.3-5.7-6.05-5.7-3.23,0-5.24.69-7.2,1.56l-1.44,6.39h1.5c.46,0,.92.64,1.04,1.21l2.77,21.67ZM117.73,179.88c4.61,0,8.7-1.09,11.12-2.3l1.85-7.84h-6.4c-1.16,1.32-3.05,2.65-5.88,2.65-2.42,0-3.63-1.32-3.75-4.26,11.47-.17,19.25-2.31,19.25-10.72,0-5.19-4.09-9.11-12.1-9.11-11.06,0-19.19,7.72-19.19,19.48,0,6.74,3.8,12.1,15.1,12.1M120.38,155.62c1.61,0,2.25,1.04,2.25,2.42,0,2.6-2.54,3.75-7.43,4.21.8-3.75,2.53-6.63,5.18-6.63M134.38,179.3h11.18l4.21-18.16c1.56-.98,4.15-2.13,7.66-2.13h1.5l2.36-10.15c-.52-.17-1.27-.23-1.78-.23-3.92,0-6.63,2.07-8.53,5.3-.17-3.4-2.19-5.41-5.59-5.41-4.09,0-6.34.69-8.7,1.5l-1.44,6.39h1.78c.58,0,.98.92.87,1.44l-4.55,19.83c-.17.75.29,1.61,1.04,1.61M167.29,179.88c3.92,0,7.26-2.07,9.51-4.44.52,2.77,2.77,4.38,6.92,4.38,2.77,0,5.24-.57,7.03-1.56l1.38-6.05h-1.5c-.58,0-1.04-.86-.92-1.44l6.74-29.28c.4-1.5-.23-2.53-1.38-2.53h-13.54l-1.73,7.38h2.94l-1.15,4.9c-1.56-1.9-3.86-2.94-7.26-2.94s-6.92,1.27-9.97,4.44c-3.97,4.03-6.05,10.43-6.05,16.25,0,7.21,3.75,10.89,8.99,10.89M175.01,171.92c-2.59,0-3.97-1.09-3.97-3.92,0-6.34,2.48-11.18,6.86-11.18.92,0,1.73.17,2.31.4l-3.29,14.35c-.69.23-1.44.34-1.9.34M209.13,179.88c4.61,0,8.7-1.09,11.12-2.3l1.85-7.84h-6.4c-1.15,1.32-3.05,2.65-5.88,2.65-2.42,0-3.63-1.32-3.74-4.26,11.47-.17,19.25-2.31,19.25-10.72,0-5.19-4.09-9.11-12.1-9.11-11.07,0-19.19,7.72-19.19,19.48,0,6.74,3.8,12.1,15.1,12.1M211.78,155.62c1.61,0,2.24,1.04,2.24,2.42,0,2.6-2.53,3.75-7.43,4.21.81-3.75,2.54-6.63,5.19-6.63"/>
-      </g>
-      <path class="av-2" d="M201.74,196.3c-.12-.88-.42-1.49-.91-1.83-.48-.34-1.11-.5-1.88-.5h-4.26v.04c.43.22.7.5.81.83.11.33.17.79.17,1.38v4.7c0,.59-.06,1.05-.17,1.38-.11.33-.38.61-.81.83v.04h4.55v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.16-.79-.16-1.38v-6.71h.04c.43,0,.75.32.97.96.22.64.31,1.43.26,2.36l2.2-1.21ZM190.11,203.12c-.56,0-1.08-.55-1.54-1.65-.46-1.1-.7-2.42-.7-3.94,0-1.11.13-1.98.39-2.59.26-.61.55-.92.88-.92.58,0,1.09.55,1.55,1.65.46,1.1.69,2.42.69,3.94,0,1.11-.13,1.98-.39,2.59-.26.61-.55.92-.88.92M189.64,203.34c1.15,0,2.18-.43,3.09-1.28.91-.86,1.37-2.02,1.37-3.5,0-.78-.14-1.49-.43-2.12-.29-.63-.66-1.13-1.11-1.49s-.94-.65-1.45-.84c-.51-.19-1.02-.29-1.51-.29-1.15,0-2.18.43-3.08,1.28-.91.86-1.36,2.02-1.36,3.5,0,.78.14,1.49.43,2.12.29.63.66,1.13,1.11,1.5.45.37.93.65,1.44.84.51.2,1.01.29,1.5.29M184.92,203.14v-.04c-.94-.39-1.54-.79-1.78-1.2-.24-.41-.37-1.02-.37-1.83v-5.85h1.61v-.26h-1.61v-3.08h-.04c-.44.86-1,1.58-1.68,2.18-.68.6-1.32.91-1.94.94v.22h1.05v5.6c0,.7.03,1.2.08,1.51.06.31.22.65.5,1.02.28.37.76.61,1.43.72.67.11,1.58.13,2.73.07M174.3,203.14h4.55v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.17-.79-.17-1.38v-10.6h-3.58v.04c.43.22.7.5.81.83.11.33.16.79.16,1.38v8.37c0,.59-.06,1.05-.16,1.38-.11.33-.38.61-.81.83v.04ZM172.96,200.9v-6.93h-3.41v.04c.34.2.56.46.66.81.1.34.15.81.15,1.39v5.72c-.43.28-.86.42-1.3.42-.56,0-.84-.35-.84-1.06v-7.32h-3.58v.04c.43.22.7.5.81.83.11.33.16.79.16,1.38v5.52c0,.45.13.82.39,1.1.26.28.68.42,1.27.42.9,0,1.94-.35,3.1-1.05v.94h3.58v-.04c-.42-.22-.68-.5-.8-.83-.12-.33-.17-.79-.17-1.38M160.78,203.27c.81,0,1.55-.34,2.24-1.02.68-.68,1.15-1.4,1.39-2.16l-.04-.02c-.68.76-1.5,1.14-2.44,1.14-.7,0-1.31-.31-1.83-.92-.52-.61-.78-1.55-.78-2.81,0-1.11.13-1.96.38-2.53.25-.58.55-.86.91-.86.44,0,.72.39.83,1.16.12.77.06,1.49-.17,2.15l.04.02,2.92-1.45c-.32-.7-.76-1.23-1.33-1.6-.57-.37-1.18-.55-1.84-.55-1.09,0-2.08.43-2.96,1.28-.89.86-1.33,2.02-1.33,3.5s.41,2.63,1.22,3.44c.81.81,1.75,1.22,2.8,1.22M151.61,203.14h4.55v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.16-.79-.16-1.38v-6.93h-3.58v.04c.43.22.7.5.81.83.11.33.16.79.16,1.38v4.7c0,.59-.05,1.05-.16,1.38-.11.33-.38.61-.81.83v.04ZM153.81,192.98c.4,0,.75-.14,1.04-.41.29-.28.43-.61.43-1s-.14-.71-.43-.98c-.29-.28-.63-.41-1.04-.41s-.75.14-1.04.41c-.29.28-.43.6-.43.98s.14.72.43,1c.29.28.63.41,1.04.41M151.52,196.3c-.12-.88-.43-1.49-.91-1.83-.48-.34-1.11-.5-1.88-.5h-4.26v.04c.43.22.7.5.81.83.11.33.16.79.16,1.38v4.7c0,.59-.06,1.05-.16,1.38-.11.33-.38.61-.81.83v.04h4.55v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.17-.79-.17-1.38v-6.71h.04c.43,0,.75.32.97.96.22.64.31,1.43.26,2.36l2.2-1.21ZM138.67,205.03c-1.17,0-1.76-.28-1.76-.84,0-.38.18-.72.55-1.01h5.01c.21,0,.35.01.43.04.08.02.12.09.12.18,0,.34-.48.7-1.44,1.07-.96.37-1.93.56-2.91.56M139.24,194.19c.4,0,.77.32,1.11.95.34.63.5,1.41.5,2.34,0,.78-.08,1.41-.25,1.87-.17.46-.4.7-.69.7-.42,0-.79-.34-1.13-1.03-.34-.68-.5-1.49-.5-2.42,0-.8.09-1.39.28-1.8s.41-.61.68-.61M142.58,201.14h-3.94c-.32,0-.55-.02-.69-.05-.14-.03-.21-.11-.21-.25s.09-.27.28-.4c.19-.13.39-.21.62-.22.23.04.46.06.7.06,1.04,0,1.98-.3,2.82-.9.84-.6,1.26-1.42,1.26-2.48,0-.82-.32-1.48-.97-1.98l1.72-.92v-.04h-4.75c-.92,0-1.76.31-2.54.92-.78.61-1.16,1.39-1.16,2.33,0,.77.23,1.4.7,1.89.46.49,1.05.83,1.76,1.01-1.59.73-2.38,1.42-2.38,2.05,0,.6.46.93,1.39.99-1.24.67-1.85,1.38-1.85,2.11,0,.4.17.72.51.95.34.23.86.35,1.54.35.84,0,1.7-.19,2.57-.56.87-.37,1.6-.81,2.2-1.32.6-.51,1.09-1.01,1.47-1.51.38-.5.57-.89.57-1.17,0-.57-.53-.86-1.6-.86M130.62,202.34c-.31,0-.59-.18-.85-.54-.26-.36-.39-.8-.39-1.33v-.2c.02-.83.21-1.47.57-1.93.21-.26.78-.76,1.71-1.52v4.27c0,.38-.1.68-.29.91-.2.23-.44.34-.73.34M134.22,200.9v-4.92c0-.64-.19-1.15-.58-1.55-.39-.4-1-.6-1.84-.6s-1.8.1-2.97.31l-1.52,2.04.04.04c1.57-1.39,2.67-2.09,3.32-2.09.33,0,.59.13.78.4.19.27.28.61.28,1.01,0,.51-.17.94-.5,1.27-.33.34-.97.79-1.91,1.35-.89.53-1.52.98-1.87,1.36-.36.38-.53.89-.53,1.52,0,.56.2,1.07.6,1.51.4.45.98.67,1.73.67.66,0,1.46-.4,2.4-1.19v1.1h3.54v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.17-.79-.17-1.38M118.82,203.14h4.55v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.16-.79-.16-1.38v-10.6h-3.58v.04c.43.22.7.5.81.83.11.33.17.79.17,1.38v8.37c0,.59-.06,1.05-.17,1.38-.11.33-.38.61-.81.83v.04ZM114.35,194.02c.43,0,.79.32,1.07.97.29.65.45,1.49.49,2.53h-3.06c0-1.14.16-2.01.48-2.61.32-.6.66-.9,1.03-.9M115.69,201.25c-.72,0-1.37-.28-1.94-.85-.57-.57-.87-1.44-.91-2.61h5.47c-.07-1.22-.45-2.19-1.12-2.91-.67-.72-1.49-1.07-2.46-1.07-.5,0-1,.1-1.49.3-.49.2-.94.49-1.35.87s-.74.88-1,1.5c-.26.62-.39,1.32-.39,2.09,0,1.52.4,2.68,1.21,3.5.81.82,1.74,1.23,2.79,1.23.89,0,1.66-.32,2.29-.96.64-.64,1.09-1.39,1.36-2.25l-.04-.02c-.81.78-1.62,1.17-2.44,1.17M106.29,202.89c-.7,0-1.29-.52-1.79-1.57-.5-1.05-.74-2.32-.74-3.83,0-1.3.18-2.16.53-2.6.35-.44.86-.66,1.52-.66h.51v8.66h-.04ZM108.94,200.9v-10.6h-3.58v.04c.43.22.7.5.81.83.11.33.17.79.17,1.38v1.43h-.42c-.59,0-1.16.09-1.71.28-.55.19-1.06.47-1.54.84-.48.37-.86.88-1.15,1.53-.29.65-.43,1.38-.43,2.2,0,1.43.42,2.51,1.25,3.23.83.72,1.94,1.08,3.32,1.08h4.26v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.16-.79-.16-1.38M92.85,202.34c-.31,0-.59-.18-.85-.54-.26-.36-.39-.8-.39-1.33v-.2c.03-.83.21-1.47.57-1.93.21-.26.78-.76,1.71-1.52v4.27c0,.38-.1.68-.29.91-.2.23-.44.34-.73.34M96.44,200.9v-4.92c0-.64-.19-1.15-.58-1.55-.39-.4-1-.6-1.84-.6s-1.8.1-2.97.31l-1.52,2.04.04.04c1.57-1.39,2.67-2.09,3.32-2.09.33,0,.59.13.78.4.19.27.28.61.28,1.01,0,.51-.17.94-.5,1.27-.33.34-.97.79-1.91,1.35-.89.53-1.52.98-1.87,1.36-.35.38-.53.89-.53,1.52,0,.56.2,1.07.6,1.51.4.45.97.67,1.73.67.66,0,1.46-.4,2.4-1.19v1.1h3.54v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.17-.79-.17-1.38M89.09,203.14v-.04c-.94-.39-1.54-.79-1.78-1.2-.24-.41-.37-1.02-.37-1.83v-5.85h1.61v-.26h-1.61v-3.08h-.04c-.44.86-1,1.58-1.68,2.18s-1.32.91-1.94.94v.22h1.05v5.6c0,.7.03,1.2.08,1.51.06.31.22.65.5,1.02.28.37.76.61,1.43.72.67.11,1.58.13,2.73.07M79.49,203.34c.92,0,1.71-.24,2.38-.72.67-.48,1-1.21,1-2.2,0-.83-.25-1.48-.76-1.95s-1.27-.88-2.3-1.22c-.49-.17-.84-.3-1.06-.39-.22-.09-.48-.2-.77-.35-.29-.15-.5-.3-.6-.47-.11-.17-.17-.35-.17-.56,0-.42.17-.76.5-1.04.33-.28.73-.41,1.19-.41.7,0,1.3.27,1.82.8.51.53,1.07,1.37,1.67,2.5h.04l-.15-3.01c-1.35-.35-2.38-.53-3.12-.53-.94,0-1.75.24-2.42.72-.67.48-1.01,1.2-1.01,2.14,0,.68.19,1.25.59,1.69.39.44,1.11.84,2.16,1.21.39.13.66.23.81.28.15.06.37.14.67.26.3.12.51.21.63.29.12.08.26.18.42.31.16.13.27.26.32.4.06.13.08.28.08.44,0,.54-.17.93-.5,1.18-.34.25-.74.38-1.22.38-.4,0-.79-.1-1.17-.3-.38-.2-.69-.43-.94-.68-.24-.25-.5-.6-.77-1.04s-.46-.77-.58-1c-.12-.23-.27-.55-.45-.96h-.02l.22,3.71c1.68.34,2.85.51,3.52.51M70.48,203.14h4.55v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.16-.79-.16-1.38v-6.93h-3.58v.04c.43.22.7.5.81.83.11.33.17.79.17,1.38v4.7c0,.59-.06,1.05-.17,1.38-.11.33-.38.61-.81.83v.04ZM72.69,192.98c.4,0,.75-.14,1.04-.41.29-.28.43-.61.43-1s-.14-.71-.43-.98c-.29-.28-.63-.41-1.04-.41s-.75.14-1.04.41c-.29.28-.43.6-.43.98s.14.72.43,1c.29.28.63.41,1.04.41M68.23,193.97v.04c.46.16.74.42.83.77.09.35.03.78-.19,1.28l-1.39,3.65-1.47-3.78c-.22-.46-.29-.86-.22-1.18.07-.32.36-.57.84-.74v-.04h-4.39v.04c.28.21.69.94,1.21,2.2l2.88,6.93h.04l2.7-6.92c.49-1.25.86-1.99,1.1-2.22v-.04h-1.95ZM57.83,194.02c.43,0,.79.32,1.07.97.29.65.45,1.49.49,2.53h-3.06c0-1.14.16-2.01.48-2.61.32-.6.66-.9,1.03-.9M59.17,201.25c-.72,0-1.37-.28-1.94-.85-.57-.57-.87-1.44-.91-2.61h5.47c-.07-1.22-.45-2.19-1.12-2.91-.67-.72-1.49-1.07-2.46-1.07-.5,0-1,.1-1.49.3-.49.2-.94.49-1.35.87-.41.38-.74.88-1,1.5-.26.62-.38,1.32-.38,2.09,0,1.52.4,2.68,1.21,3.5.81.82,1.74,1.23,2.79,1.23.89,0,1.66-.32,2.29-.96.64-.64,1.09-1.39,1.36-2.25l-.04-.02c-.81.78-1.62,1.17-2.44,1.17M53.66,196.3c-.12-.88-.43-1.49-.91-1.83-.48-.34-1.11-.5-1.88-.5h-4.26v.04c.43.22.7.5.81.83.11.33.16.79.16,1.38v4.7c0,.59-.05,1.05-.16,1.38-.11.33-.38.61-.81.83v.04h4.55v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.16-.79-.16-1.38v-6.71h.04c.43,0,.75.32.97.96.22.64.31,1.43.26,2.36l2.2-1.21ZM38.62,202.34c-.31,0-.59-.18-.85-.54-.26-.36-.4-.8-.4-1.33v-.2c.03-.83.21-1.47.57-1.93.21-.26.78-.76,1.71-1.52v4.27c0,.38-.1.68-.29.91-.2.23-.44.34-.73.34M42.21,200.9v-4.92c0-.64-.19-1.15-.58-1.55-.38-.4-1-.6-1.84-.6s-1.8.1-2.97.31l-1.52,2.04.04.04c1.57-1.39,2.67-2.09,3.32-2.09.33,0,.59.13.78.4.19.27.28.61.28,1.01,0,.51-.16.94-.5,1.27s-.97.79-1.91,1.35c-.89.53-1.52.98-1.87,1.36-.35.38-.53.89-.53,1.52,0,.56.2,1.07.6,1.51.4.45.98.67,1.73.67.66,0,1.46-.4,2.4-1.19v1.1h3.54v-.04c-.43-.22-.7-.5-.81-.83-.11-.33-.16-.79-.16-1.38M34.42,198.15c-.18.54-.36,1.01-.53,1.4-.17.4-.39.82-.65,1.26s-.54.8-.83,1.08c-.29.28-.65.52-1.05.71-.41.19-.85.28-1.33.28h-2.18v-10.35c0-.49.12-.93.37-1.32.24-.39.57-.68.99-.88v-.04h-5.61v.04c.43.2.77.49,1.01.88.24.39.37.83.37,1.32v8.37c0,.49-.12.93-.37,1.32-.24.39-.58.68-1.01.88v.04h10.49l.38-4.99h-.04Z"/>
-    </g>
-  </g>
-</svg></div>
-    <div class="carrusel" id="carrusel"><div class="pista" id="pista"><div class="nt-vacio">Cargando noticias…</div></div></div>
+  <section class="empresas">
+    <div class="carrusel" id="carrusel"><div class="pista" id="pista"><div class="em-vacio">Cargando…</div></div></div>
     <div class="puntos" id="puntos"></div>
   </section>
 
   <div class="estado" id="estado"></div>
 </div>
 
-<script>
-/* Generador de códigos QR (modo byte, corrección M, versiones 1-10). Basado en el algoritmo estándar ISO 18004. */
-const QR = (function(){
-  const ECC = [-1,10,16,26,18,24,16,18,22,22,26];   // palabras de corrección por bloque (nivel M)
-  const NBL = [-1,1,1,1,2,2,4,4,4,5,5];              // número de bloques (nivel M)
-  const bit = (v,i) => ((v >>> i) & 1) !== 0;
-  function mul(x,y){ let z=0; for(let i=7;i>=0;i--){ z=(z<<1)^((z>>>7)*0x11D); z^=((y>>>i)&1)*x; } return z; }
-  function divisor(deg){ const r=new Array(deg).fill(0); r[deg-1]=1; let root=1;
-    for(let i=0;i<deg;i++){ for(let j=0;j<deg;j++){ r[j]=mul(r[j],root); if(j+1<deg) r[j]^=r[j+1]; } root=mul(root,2); } return r; }
-  function remainder(data,div){ const r=div.map(()=>0);
-    for(const b of data){ const f=b^r.shift(); r.push(0); div.forEach((c,i)=>{ r[i]^=mul(c,f); }); } return r; }
-  function rawModules(v){ let r=(16*v+128)*v+64; if(v>=2){ const n=Math.floor(v/7)+2; r-=(25*n-10)*n-55; if(v>=7) r-=36; } return r; }
-  function dataWords(v){ return Math.floor(rawModules(v)/8) - ECC[v]*NBL[v]; }
-
-  function make(text){
-    const bytes = Array.from(new TextEncoder().encode(text));
-    let ver = 1;
-    while(ver<=10 && (4 + (ver<=9?8:16) + bytes.length*8) > dataWords(ver)*8) ver++;
-    if(ver>10) return null;                       // texto demasiado largo
-    const size = ver*4+17;
-    const m = Array.from({length:size},()=>new Array(size).fill(false));
-    const fn = Array.from({length:size},()=>new Array(size).fill(false));
-    const setF = (x,y,d)=>{ m[y][x]=d; fn[y][x]=true; };
-
-    // --- patrones de función ---
-    for(let i=0;i<size;i++){ setF(6,i,i%2===0); setF(i,6,i%2===0); }
-    const finder=(cx,cy)=>{ for(let dy=-4;dy<=4;dy++) for(let dx=-4;dx<=4;dx++){
-      const d=Math.max(Math.abs(dx),Math.abs(dy)), x=cx+dx, y=cy+dy;
-      if(x>=0&&x<size&&y>=0&&y<size) setF(x,y,d!==2&&d!==4); } };
-    finder(3,3); finder(size-4,3); finder(3,size-4);
-    const na = ver===1 ? 0 : Math.floor(ver/7)+2;
-    const pos = [];
-    if(ver>1){ const step=Math.ceil((ver*4+4)/(na*2-2))*2; pos.push(6); for(let p=size-7;pos.length<na;p-=step) pos.splice(1,0,p); }
-    for(let i=0;i<na;i++) for(let j=0;j<na;j++){
-      if((i===0&&j===0)||(i===0&&j===na-1)||(i===na-1&&j===0)) continue;
-      for(let dy=-2;dy<=2;dy++) for(let dx=-2;dx<=2;dx++) setF(pos[i]+dx,pos[j]+dy,Math.max(Math.abs(dx),Math.abs(dy))!==1);
-    }
-    const formato=(mask)=>{
-      const data=(0<<3)|mask; let rem=data;                       // nivel M = 0
-      for(let i=0;i<10;i++) rem=(rem<<1)^((rem>>>9)*0x537);
-      const bits=((data<<10)|rem)^0x5412;
-      for(let i=0;i<=5;i++) setF(8,i,bit(bits,i));
-      setF(8,7,bit(bits,6)); setF(8,8,bit(bits,7)); setF(7,8,bit(bits,8));
-      for(let i=9;i<15;i++) setF(14-i,8,bit(bits,i));
-      for(let i=0;i<8;i++) setF(size-1-i,8,bit(bits,i));
-      for(let i=8;i<15;i++) setF(8,size-15+i,bit(bits,i));
-      setF(8,size-8,true);
-    };
-    formato(0);
-    if(ver>=7){ let rem=ver; for(let i=0;i<12;i++) rem=(rem<<1)^((rem>>>11)*0x1F25);
-      const bits=(ver<<12)|rem;
-      for(let i=0;i<18;i++){ const c=bit(bits,i), a=size-11+i%3, b=Math.floor(i/3); setF(a,b,c); setF(b,a,c); } }
-
-    // --- datos + corrección de errores ---
-    const bb=[]; const push=(v,n)=>{ for(let i=n-1;i>=0;i--) bb.push((v>>>i)&1); };
-    push(4,4); push(bytes.length, ver<=9?8:16); bytes.forEach(b=>push(b,8));
-    const cap=dataWords(ver)*8;
-    push(0,Math.min(4,cap-bb.length)); while(bb.length%8) bb.push(0);
-    const data=[]; for(let i=0;i<bb.length;i+=8){ let v=0; for(let j=0;j<8;j++) v=(v<<1)|bb[i+j]; data.push(v); }
-    for(let pad=0xEC;data.length<dataWords(ver);pad^=0xEC^0x11) data.push(pad);
-
-    const nb=NBL[ver], el=ECC[ver], raw=Math.floor(rawModules(ver)/8);
-    const nShort=nb-raw%nb, shortLen=Math.floor(raw/nb), div=divisor(el), blocks=[];
-    for(let i=0,k=0;i<nb;i++){
-      const dl=shortLen-el+(i<nShort?0:1), dat=data.slice(k,k+dl); k+=dl;
-      const ec=remainder(dat,div); if(i<nShort) dat.push(0); blocks.push(dat.concat(ec));
-    }
-    const all=[];
-    for(let i=0;i<blocks[0].length;i++) blocks.forEach((b,j)=>{ if(i!==shortLen-el||j>=nShort) all.push(b[i]); });
-
-    // --- colocar datos en zigzag ---
-    let idx=0;
-    for(let right=size-1;right>=1;right-=2){
-      if(right===6) right=5;
-      for(let vert=0;vert<size;vert++) for(let j=0;j<2;j++){
-        const x=right-j, up=((right+1)&2)===0, y=up?size-1-vert:vert;
-        if(!fn[y][x] && idx<all.length*8){ m[y][x]=bit(all[idx>>>3],7-(idx&7)); idx++; }
-      }
-    }
-
-    // --- máscara: se elige la de menor penalización ---
-    const cond=[(x,y)=>(x+y)%2===0,(x,y)=>y%2===0,(x,y)=>x%3===0,(x,y)=>(x+y)%3===0,
-      (x,y)=>(Math.floor(x/3)+Math.floor(y/2))%2===0,(x,y)=>x*y%2+x*y%3===0,
-      (x,y)=>(x*y%2+x*y%3)%2===0,(x,y)=>((x+y)%2+x*y%3)%2===0];
-    const aplicar=mk=>{ for(let y=0;y<size;y++) for(let x=0;x<size;x++) if(!fn[y][x]&&cond[mk](x,y)) m[y][x]=!m[y][x]; };
-    const penal=()=>{
-      let p=0;
-      const lineas=[]; for(let i=0;i<size;i++){ lineas.push(m[i].map(Number).join('')); lineas.push(m.map(r=>+r[i]).join('')); }
-      for(const s of lineas){
-        for(const r of s.match(/0+|1+/g)) if(r.length>=5) p+=3+r.length-5;
-        const t='0000'+s+'0000';
-        p+=40*((t.match(/(?=10111010000)/g)||[]).length+(t.match(/(?=00001011101)/g)||[]).length);
-      }
-      for(let y=0;y<size-1;y++) for(let x=0;x<size-1;x++) if(m[y][x]===m[y][x+1]&&m[y][x]===m[y+1][x]&&m[y][x]===m[y+1][x+1]) p+=3;
-      const dark=m.reduce((a,r)=>a+r.filter(Boolean).length,0), tot=size*size;
-      return p+(Math.ceil(Math.abs(dark*20-tot*10)/tot)-1)*10;
-    };
-    let best=0,bp=Infinity;
-    for(let mk=0;mk<8;mk++){ aplicar(mk); formato(mk); const p=penal(); if(p<bp){bp=p;best=mk;} aplicar(mk); }
-    aplicar(best); formato(best);
-    return m;
-  }
-
-  // SVG con el código (sin zona de silencio; la deja el contenedor)
-  function svg(text){
-    const m=make(text); if(!m) return '';
-    const n=m.length; let d='';
-    for(let y=0;y<n;y++){ let x=0; while(x<n){ if(!m[y][x]){x++;continue;} let l=0; while(x+l<n&&m[y][x+l]) l++; d+=`M${x} ${y}h${l}v1h-${l}z`; x+=l; } }
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges"><path d="${d}" fill="#221e20"/></svg>`;
-  }
-  return {make, svg};
-})();
-</script>
 <script>
 const LAT = 36.8381, LON = -2.4597;   // Almería
 const REFRESCO_MIN = 15;              // actualización del clima (minutos)
@@ -333,15 +185,60 @@ function ajustar(){
 }
 addEventListener('resize', ajustar); ajustar();
 
-// Reloj
+// Hora online
+// La hora NO se toma del reloj del equipo: se pregunta a una fuente online y se guarda la diferencia
+// (desfase) entre esa hora y la del equipo, que se aplica en cada segundo. Se vuelve a sincronizar cada
+// REFRESCO_HORA_MIN minutos y al recuperar la conexión. Las fuentes se prueban por orden hasta que una
+// responde; si todas fallan se sigue con el último desfase conocido (o, si nunca hubo, con la hora local).
+const REFRESCO_HORA_MIN = 10;
+const TIMEOUT_HORA_MS = 6000;
+const FUENTES_HORA = [
+  // [nombre, función que devuelve la hora UTC en ms, margen de error por redondeo del servidor en ms]
+  ['worldtimeapi.org', async s => {
+    const j = await (await fetch('https://worldtimeapi.org/api/timezone/Etc/UTC', {cache:'no-store', signal:s})).json();
+    const t = Date.parse(j.utc_datetime); return Number.isFinite(t) ? t : j.unixtime * 1000;
+  }, 0],
+  ['timeapi.io', async s => {
+    const j = await (await fetch('https://timeapi.io/api/Time/current/zone?timeZone=UTC', {cache:'no-store', signal:s})).json();
+    return Date.UTC(j.year, j.month - 1, j.day, j.hour, j.minute, j.seconds, j.milliSeconds || 0);
+  }, 0],
+  // Respaldo: cabecera "Date" del propio servidor donde está alojado el dashboard (precisión de 1 s)
+  ['servidor propio', async s => {
+    const r = await fetch(location.pathname + '?hora=' + Date.now(), {method:'HEAD', cache:'no-store', signal:s});
+    return Date.parse(r.headers.get('date'));
+  }, 500],
+];
+let desfase = 0;   // desfase = hora online - hora del equipo (ms)
+
+async function sincronizarHora(){
+  for(const [nombre, leer, sesgo] of FUENTES_HORA){
+    const ctl = new AbortController(), corte = setTimeout(() => ctl.abort(), TIMEOUT_HORA_MS);
+    try{
+      const t0 = performance.now();
+      const servidor = await leer(ctl.signal);
+      const ida_vuelta = performance.now() - t0;
+      if(!Number.isFinite(servidor)) throw new Error('hora no válida');
+      // La hora del servidor corresponde, de media, a la mitad del viaje de ida y vuelta
+      desfase = (servidor + sesgo + ida_vuelta / 2) - Date.now();
+      reloj();
+      return;
+    }catch(e){ console.warn('Hora online: falló ' + nombre, e); }
+    finally{ clearTimeout(corte); }
+  }
+}
+
+// Reloj (siempre en la zona TZ, con independencia de la zona y la hora del equipo)
 function reloj(){
-  const now = new Date();
+  const now = new Date(Date.now() + desfase);
   document.getElementById('hm').textContent =
     now.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit',timeZone:TZ});
   document.getElementById('fecha').textContent =
     now.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long',timeZone:TZ});
 }
 reloj(); setInterval(reloj, 1000);
+sincronizarHora(); setInterval(sincronizarHora, REFRESCO_HORA_MIN*60*1000);
+addEventListener('online', sincronizarHora);
+document.addEventListener('visibilitychange', () => { if(!document.hidden) sincronizarHora(); });
 
 // Clima (Open-Meteo, sin clave)
 const WMO = {
@@ -377,14 +274,36 @@ async function clima(){
 }
 clima(); setInterval(clima, REFRESCO_MIN*60*1000);
 
-/* ====== NOTICIAS ====== */
-// noticias.json lo genera y actualiza automáticamente GitHub Actions a partir del feed de aenverde.es
-const NOTICIAS_JSON = 'noticias.json';
-const NUM_NOTICIAS = 5, REFRESCO_NOTICIAS_MIN = 10, SEG_POR_NOTICIA = 8;
-let vistas = null, pos = 0, total = 0, temporizador = null;
+/* ====== SECCIONES ROTATIVAS (logos) ====== */
+// La configuración la genera admin.html. Se lee de dos sitios y gana la más reciente (updatedAt):
+//  - localStorage: cambios hechos en este mismo navegador (se ven al instante)
+//  - logos.json: archivo exportado desde admin.html, junto a este index.html
+const LOGOS_JSON = 'logos.json', LS_KEY = 'coexphal.logos.v1';
+const REFRESCO_LOGOS_MIN = 10;
 const pista = document.getElementById('pista');
 const puntos = document.getElementById('puntos');
+const carrusel = document.getElementById('carrusel');
+let firma = null, pos = 0, total = 0, segs = [], temporizador = null;
 
+// Formato antiguo (una sola sección) -> formato con secciones
+function migrar(o){
+  if(o && !Array.isArray(o.secciones) && Array.isArray(o.paginas))
+    return {...o, v:2, secciones:[{id:'s1', titulo:typeof o.titulo === 'string' ? o.titulo : 'Empresas asociadas',
+      columnas:o.columnas, filas:o.filas, segundos:o.segundos, paginas:o.paginas}]};
+  return o;
+}
+const valida = c => c && Array.isArray(c.logos) && Array.isArray(c.secciones);
+function leerLocal(){
+  try{ const t = localStorage.getItem(LS_KEY); return t ? migrar(JSON.parse(t)) : null; }catch(e){ return null; }
+}
+async function leerRemoto(){
+  try{
+    const r = await fetch(LOGOS_JSON + '?t=' + Date.now(), {cache:'no-store'});
+    return r.ok ? migrar(await r.json()) : null;
+  }catch(e){ return null; }
+}
+
+/* --- pista deslizante: misma mecánica que el carrusel de noticias --- */
 function mover(p, animar = true){
   pista.style.transition = animar ? '' : 'none';
   pista.style.transform = `translateX(-${p * 100}%)`;
@@ -405,15 +324,14 @@ function anterior(){
   programar();
 }
 function programar(){
-  clearInterval(temporizador);
-  if(total > 1) temporizador = setInterval(siguiente, SEG_POR_NOTICIA * 1000);
+  clearTimeout(temporizador);
+  if(total > 1) temporizador = setTimeout(siguiente, (segs[pos % total] || 8) * 1000);
 }
 // Al terminar el desplazamiento hasta el duplicado final, se vuelve a la primera sin que se note
 pista.addEventListener('transitionend', e => { if(e.target === pista && pos === total) mover(0, false); });
 
 // Deslizar con el dedo o el ratón
 let x0 = null;
-const carrusel = document.getElementById('carrusel');
 carrusel.addEventListener('pointerdown', e => { x0 = e.clientX; });
 carrusel.addEventListener('pointerup', e => {
   if(x0 === null) return;
@@ -422,92 +340,60 @@ carrusel.addEventListener('pointerup', e => {
 });
 carrusel.addEventListener('pointercancel', () => { x0 = null; });
 
-function crearNoticia(x, nueva){
-  const d = document.createElement('div'); d.className = 'nt' + (nueva ? ' nueva' : '');
-  const t = document.createElement('time');
-  t.textContent = isNaN(x.fecha) ? '' : x.fecha.toLocaleDateString('es-ES',{day:'numeric',month:'long',timeZone:TZ});
-  const s = document.createElement('span'); s.textContent = x.titulo;
-  d.append(t);
-  if(x.imagen){
-    const im = document.createElement('img');
-    im.referrerPolicy = 'no-referrer'; im.alt = ''; im.src = x.imagen;
-    im.addEventListener('error', () => im.remove());   // si la imagen falla, se oculta
-    d.append(im);
+/* --- construcción de las diapositivas (una por página de cada sección) --- */
+function crearSlide(s, p, mapa){
+  const d = document.createElement('div'); d.className = 'em-slide';
+  if(s.titulo){ const t = document.createElement('div'); t.className = 'em-tit'; t.textContent = s.titulo; d.append(t); }
+  const rej = document.createElement('div'); rej.className = 'em-rej';
+  rej.style.setProperty('--cols', s.columnas); rej.style.setProperty('--filas', s.filas);
+  for(let i = 0; i < s.columnas * s.filas; i++){
+    const l = mapa.get(p[i]);
+    const cel = document.createElement('div'); cel.className = 'em-cel' + (l ? '' : ' vacia');
+    if(l){ const im = new Image(); im.src = l.src; im.alt = l.nombre || ''; im.draggable = false; cel.append(im); }
+    rej.append(cel);
   }
-  d.append(s);
-  const url = urlQR(x);
-  if(x.descripcion || url){
-    const pie = document.createElement('div'); pie.className = 'nt-pie';
-    const txt = document.createElement('div'); txt.className = 'nt-txt';
-    if(x.descripcion){ const p = document.createElement('p'); p.textContent = x.descripcion; txt.append(p); }
-    if(url){
-      const l = document.createElement('div'); l.className = 'nt-leer'; l.textContent = 'Escanea para leer la noticia completa';
-      txt.append(l);
-    }
-    pie.append(txt);
-    if(url){
-      const q = document.createElement('div'); q.className = 'nt-qr';
-      q.innerHTML = QR.svg(url);    // SVG generado por nuestro propio código a partir de la URL
-      pie.append(q);
-    }
-    d.append(pie);
-  }
-  if(!x.imagen && !x.descripcion) d.classList.add('solo');
+  d.append(rej);
   return d;
 }
-// Enlace al que apunta el QR. El corto (?p=ID, es el guid de WordPress y redirige a la noticia) da un
-// código con menos cuadros, más grande y fácil de leer en una pantalla LED. Poner false para usar el enlace completo.
-const QR_ENLACE_CORTO = true;
-function urlQR(x){
-  if(QR_ENLACE_CORTO && /^https?:\/\/[^\s?#]+\/\?p=\d+$/.test(x.id)) return x.id;
-  try{ const u = new URL(x.enlace); u.search = ''; u.hash = ''; return u.href; }catch(e){ return ''; }
-}
-// Si el contenido de una noticia no cabe, primero se reduce la imagen, luego la descripción; nunca se recorta el titular
-function ajustarNoticias(){
-  for(const n of pista.querySelectorAll('.nt')){
-    n.classList.remove('c1','c2');
-    const im = n.querySelector('img');
-    if(im) im.style.height = '';
-    const sobra = () => n.scrollHeight > n.clientHeight + 1;
-    if(im && sobra()){
-      let h = im.offsetHeight;
-      while(h > 90 && sobra()){ h -= 6; im.style.height = h + 'px'; }
-    }
-    if(sobra()) n.classList.add('c1');
-    if(sobra()) n.classList.add('c2');
+
+function pintar(c){
+  const f = c ? JSON.stringify(c) : '';
+  if(f === firma) return;                       // sin cambios: no reiniciar la rotación
+  firma = f;
+  clearTimeout(temporizador);
+  pista.replaceChildren(); puntos.replaceChildren(); total = 0; segs = []; mover(0, false);
+
+  const vacio = txt => pista.replaceChildren(Object.assign(document.createElement('div'), {className:'em-vacio', textContent:txt}));
+  if(!c){ vacio('Sin contenido todavía. Añádelo desde admin.html'); return; }
+
+  const mapa = new Map(c.logos.map(l => [l.id, l]));
+  const slides = [];
+  c.secciones.forEach(s => {
+    const sec = {titulo: typeof s.titulo === 'string' ? s.titulo : '',
+      columnas: Math.max(1, +s.columnas || 2), filas: Math.max(1, +s.filas || 4)};
+    const seg = Math.max(3, +s.segundos || 8);
+    (s.paginas || []).filter(p => p.some(id => mapa.has(id)))      // se saltan las páginas vacías
+      .forEach(p => { slides.push(crearSlide(sec, p, mapa)); segs.push(seg); });
+  });
+  if(!slides.length){ vacio('Sin contenido todavía. Añádelo desde admin.html'); return; }
+
+  total = slides.length;
+  pista.replaceChildren(...slides);
+  if(total > 1){
+    pista.append(slides[0].cloneNode(true));    // duplicado final para el bucle infinito
+    for(let i = 0; i < total; i++) puntos.append(document.createElement('i'));
   }
-}
-if(document.fonts && document.fonts.ready) document.fonts.ready.then(() => ajustarNoticias());
-// El alto disponible cambia si el bloque del clima crece (descripción más larga) o al cargar la fuente
-if(typeof ResizeObserver !== 'undefined') new ResizeObserver(() => ajustarNoticias()).observe(document.getElementById('carrusel'));
-function mensaje(texto){
-  if(total) return;   // si ya hay noticias en pantalla, se conservan
-  pista.replaceChildren(Object.assign(document.createElement('div'), {className:'nt-vacio', textContent:texto}));
-}
-
-async function noticias(){
-  let lista;
-  try{
-    const r = await fetch(NOTICIAS_JSON + '?t=' + Date.now(), {cache:'no-store'});
-    if(!r.ok) throw new Error('HTTP ' + r.status);
-    lista = (await r.json()).items.map(x => ({id:x.id, titulo:x.titulo, fecha:new Date(x.fecha), imagen:x.imagen || '', descripcion:x.descripcion || '', enlace:x.enlace || ''}));
-  }catch(e){ return mensaje('No se han podido cargar las noticias.'); }
-  if(!lista.length) return mensaje('Todavía no hay noticias.');
-
-  lista.sort((a,b) => (b.fecha||0) - (a.fecha||0));
-  lista = lista.slice(0, NUM_NOTICIAS);
-  total = lista.length;
-
-  const nodos = lista.map(x => crearNoticia(x, vistas && !vistas.has(x.id)));
-  if(total > 1) nodos.push(crearNoticia(lista[0], vistas && !vistas.has(lista[0].id)));   // duplicado final para el bucle
-  pista.replaceChildren(...nodos);
-  ajustarNoticias();
-  puntos.replaceChildren(...lista.map(() => document.createElement('i')));
-  mover(Math.min(pos % total, total - 1), false);
+  mover(0, false);
   programar();
-  vistas = new Set([...(vistas||[]), ...lista.map(x => x.id)]);
 }
-noticias(); setInterval(noticias, REFRESCO_NOTICIAS_MIN*60*1000);
+
+async function logos(){
+  const cands = [leerLocal(), await leerRemoto()].filter(valida)
+    .sort((a,b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+  pintar(cands[0] || null);
+}
+logos(); setInterval(logos, REFRESCO_LOGOS_MIN*60*1000);
+addEventListener('storage', e => { if(e.key === LS_KEY) logos(); });   // cambios hechos desde admin.html en este navegador
 </script>
 </body>
 </html>
