@@ -5,3 +5,7 @@ Versión modificada a partir de la versión 1.2.1 del dashboard original para un
 [v1.0.1]
 -
 + Cambiado el fetching de la hora local. Ahora el dashboard ya no usa la hora local del equipo, sino desde varios servidores online.
+
+[v1.0.2]
+-
++ Añadida decoración navideña automática.
