@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "https://www.aenverde.es/?p=119561",
+   "titulo": "Las 5 noticias más leídas de AenVerde en 2026",
+   "fecha": "2026-12-31T12:07:04+00:00",
+   "enlace": "https://www.aenverde.es/las-5-noticias-mas-leidas-de-aenverde-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=las-5-noticias-mas-leidas-de-aenverde-en-2026",
+   "imagen": "imagenes/119561.jpg",
+   "descripcion": "A primera vista, un bioplástico fabricado con bambú tiene poco que ver con las exportaciones hortofrutícolas de Almería. Tampoco parece sencillo relacionar una hamburguesa vegetal con el absentismo laboral o con los hábitos de compra de 2035. Sin embargo, las cinco noticias más leídas de AenVerde durante 2026 están unidas por una misma pregunta: ¿Cómo…"
+  },
+  {
    "id": "https://www.aenverde.es/?p=119552",
    "titulo": "Almería brinda por 2027 con ‘Los 12 Tomates de la Suerte’",
    "fecha": "2026-12-31T11:07:14+00:00",
@@ -15,6 +23,14 @@
    "enlace": "https://www.aenverde.es/espana-cierra-el-ano-con-sus-reservas-de-agua-al-58-de-su-capacidad/?utm_source=rss&utm_medium=rss&utm_campaign=espana-cierra-el-ano-con-sus-reservas-de-agua-al-58-de-su-capacidad",
    "imagen": "imagenes/119553.png",
    "descripcion": "La reserva hídrica española se sitúa al 58 % de su capacidad total, con 32.494 hectómetros cúbicos almacenados. Durante este periodo, el volumen de agua ha aumentado en 454 hm³, lo que equivale al 0,8 % de la capacidad total de los embalses, según informa el Ministerio para la Transición Ecológica y el Reto Demográfico.…"
+  },
+  {
+   "id": "https://www.aenverde.es/?p=119565",
+   "titulo": "Gabriel Trenzado: Un nuevo año para afrontar los retos con luces largas",
+   "fecha": "2026-12-31T08:21:00+00:00",
+   "enlace": "https://www.aenverde.es/gabriel-trenzado-un-nuevo-ano-para-afrontar-los-retos-con-luces-largas/?utm_source=rss&utm_medium=rss&utm_campaign=gabriel-trenzado-un-nuevo-ano-para-afrontar-los-retos-con-luces-largas",
+   "imagen": "imagenes/119565.png",
+   "descripcion": "Cerramos 2026 a toda velocidad y con vértigo. La geopolítica y las guerras siguen lanzando una opa hostil sobre la economía, manteniendo los costes energéticos por las nubes y generando incertidumbre en los mercados, especialmente en todo lo que afecta al abastecimiento de materias primas necesarias para la producción, con el consiguiente impacto en la…"
   },
   {
    "id": "https://www.aenverde.es/?p=119547",
@@ -63,22 +79,6 @@
    "enlace": "https://www.aenverde.es/andalucia-concentra-el-37-de-las-exportaciones-hortofruticolas-nacionales-con-almeria-a-la-cabeza/?utm_source=rss&utm_medium=rss&utm_campaign=andalucia-concentra-el-37-de-las-exportaciones-hortofruticolas-nacionales-con-almeria-a-la-cabeza",
    "imagen": "imagenes/119525.jpg",
    "descripcion": "Las exportaciones hortofrutícolas de Andalucía alcanzaron los 6.714 millones de euros entre enero y octubre de 2026, la cifra más elevada para este periodo desde que existen datos homologables (1995). Este resultado supone un crecimiento interanual del 7,4%, más de 2,3 puntos por encima de la media nacional (5,1%). Andalucía TRADE desarrolla a lo largo…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=119520",
-   "titulo": "Curso online de igualdad, diversidad y prevención del acoso en la empresa",
-   "fecha": "2026-12-29T11:07:36+00:00",
-   "enlace": "https://www.aenverde.es/curso-online-de-igualdad-diversidad-y-prevencion-del-acoso-en-la-empresa/?utm_source=rss&utm_medium=rss&utm_campaign=curso-online-de-igualdad-diversidad-y-prevencion-del-acoso-en-la-empresa",
-   "imagen": "imagenes/119520.jpg",
-   "descripcion": "El departamento de Formación de COEXPHAL ha organizado un nuevo curso online sobre igualdad, diversidad y prevención del acoso en la empresa. La fecha prevista es del 13 al 28 de enero de 2027. El curso tiene una duración de 30 horas y está dirigido a las personas integrantes de la Comisión Negociadora, responsables de…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=119518",
-   "titulo": "El año 2026 en la exportación hortofrutícola",
-   "fecha": "2026-12-29T08:52:49+00:00",
-   "enlace": "https://www.aenverde.es/2026-exportacion-hortofruticola-frutas-y-hortalizas/?utm_source=rss&utm_medium=rss&utm_campaign=2026-exportacion-hortofruticola-frutas-y-hortalizas",
-   "imagen": "imagenes/119518.png",
-   "descripcion": "El incremento de los costes de producción, la competencia de países terceros, especialmente Marruecos, y la falta de productos fitosanitarios, así como la reforma de la PAC, han marcado la actividad del sector productor y exportador de frutas y hortalizas durante 2026, un año que concluirá, según las estimaciones de FEPEX basadas en los datos…"
   }
  ]
 }
