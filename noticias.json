@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "https://www.aenverde.es/?p=119552",
+   "titulo": "Almería brinda por 2027 con ‘Los 12 Tomates de la Suerte’",
+   "fecha": "2026-12-31T11:07:14+00:00",
+   "enlace": "https://www.aenverde.es/almeria-brinda-por-2027-con-los-12-tomates-de-la-suerte/?utm_source=rss&utm_medium=rss&utm_campaign=almeria-brinda-por-2027-con-los-12-tomates-de-la-suerte",
+   "imagen": "imagenes/119552.jpg",
+   "descripcion": "Doce, once, diez… ¡Feliz 2027! Miles de almerienses se congregaron anoche en la Plaza de la Constitución para despedir anticipadamente el año en la tercera edición de ‘Los 12 Tomates de la Suerte’. Una iniciativa que cumple su tercera edición, impulsada por la Cofradía del Tomate junto al Ayuntamiento de Almería y Almería Gastronómica, que…"
+  },
+  {
+   "id": "https://www.aenverde.es/?p=119553",
+   "titulo": "España cierra el año con sus reservas de agua al 58 % de su capacidad",
+   "fecha": "2026-12-31T10:55:15+00:00",
+   "enlace": "https://www.aenverde.es/espana-cierra-el-ano-con-sus-reservas-de-agua-al-58-de-su-capacidad/?utm_source=rss&utm_medium=rss&utm_campaign=espana-cierra-el-ano-con-sus-reservas-de-agua-al-58-de-su-capacidad",
+   "imagen": "imagenes/119553.png",
+   "descripcion": "La reserva hídrica española se sitúa al 58 % de su capacidad total, con 32.494 hectómetros cúbicos almacenados. Durante este periodo, el volumen de agua ha aumentado en 454 hm³, lo que equivale al 0,8 % de la capacidad total de los embalses, según informa el Ministerio para la Transición Ecológica y el Reto Demográfico.…"
+  },
+  {
    "id": "https://www.aenverde.es/?p=119547",
    "titulo": "La modernización de regadíos en Cuevas de Almanzora beneficia a 1.800 agricultores",
    "fecha": "2026-12-30T13:48:27+00:00",
@@ -63,22 +79,6 @@
    "enlace": "https://www.aenverde.es/2026-exportacion-hortofruticola-frutas-y-hortalizas/?utm_source=rss&utm_medium=rss&utm_campaign=2026-exportacion-hortofruticola-frutas-y-hortalizas",
    "imagen": "imagenes/119518.png",
    "descripcion": "El incremento de los costes de producción, la competencia de países terceros, especialmente Marruecos, y la falta de productos fitosanitarios, así como la reforma de la PAC, han marcado la actividad del sector productor y exportador de frutas y hortalizas durante 2026, un año que concluirá, según las estimaciones de FEPEX basadas en los datos…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=119528",
-   "titulo": "Almería repartirá 8.000 bolsas de tomates Lobello en sus campanadas anticipadas",
-   "fecha": "2026-12-29T08:00:53+00:00",
-   "enlace": "https://www.aenverde.es/almeria-repartira-8-000-bolsas-de-tomates-lobello-en-sus-campanadas-anticipadas/?utm_source=rss&utm_medium=rss&utm_campaign=almeria-repartira-8-000-bolsas-de-tomates-lobello-en-sus-campanadas-anticipadas",
-   "imagen": "imagenes/119528.jpg",
-   "descripcion": "La Plaza Vieja de Almería acogerá mañana miércoles 30 de diciembre, desde las 19.00 horas, la tercera edición de ‘Los 12 Tomates de la Suerte‘, que repartirá 8.000 bolsas de tomates cherry pera de la variedad Lobello, del Grupo Caparrós, un 33% más que las 6.000 del pasado año y muy por encima de las…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=119486",
-   "titulo": "Hortyfruta activa la Extensión de Norma para pepino",
-   "fecha": "2026-12-28T12:20:53+00:00",
-   "enlace": "https://www.aenverde.es/hortyfruta-activa-la-extension-de-norma-para-pepino-2/?utm_source=rss&utm_medium=rss&utm_campaign=hortyfruta-activa-la-extension-de-norma-para-pepino-2",
-   "imagen": "imagenes/119486.png",
-   "descripcion": "El Comité de Crisis de Hortyfruta, la Interprofesional de Frutas y Hortalizas de Andalucía, ha decidido activar la Extensión de Norma para pepino Almería cultivado bajo invernadero en agricultura convencional. Desde mañana martes 29 de diciembre no se podrán comercializar las segundas categorías de pepino Almería. Solo llegarán al mercado las categorías extra y primera…"
   }
  ]
 }
